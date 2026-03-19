@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="open.png">image/csv_18452136.png</file>
+        <file alias="save.png">image/save-icon_64082.png</file>
+        <file>Main.qml</file>
+    </qresource>
+</RCC>
